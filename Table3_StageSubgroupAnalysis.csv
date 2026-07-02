@@ -1,0 +1,7 @@
+"Stage","N","HR","Lower95CI","Upper95CI","Pvalue"
+"Localized only",195725,0.393,0.388,0.398,"<0.001"
+"Distant site(s)/node(s) involved",468915,0.499,0.491,0.507,"<0.001"
+"Regional by both direct extension and lymph node involvement",56167,0.509,0.498,0.521,"<0.001"
+"Regional lymph nodes involved only",77088,0.469,0.459,0.479,"<0.001"
+"Unknown/unstaged/unspecified/DCO",42980,0.959,0.933,0.986,"0.003"
+"Regional by direct extension only",61836,0.364,0.356,0.372,"<0.001"

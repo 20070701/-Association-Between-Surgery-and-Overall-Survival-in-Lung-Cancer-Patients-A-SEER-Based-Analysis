@@ -1,0 +1,8 @@
+"SubgroupType","Subgroup","N","HR","Lower95CI","Upper95CI","Pvalue"
+"Age group","65-79",448686,0.419,0.415,0.423,"<0.001"
+"Age group","<65",270933,0.398,0.392,0.404,"<0.001"
+"Age group",">=80",183093,0.509,0.501,0.518,"<0.001"
+"Histology group","Adenocarcinoma",375302,0.417,0.412,0.421,"<0.001"
+"Histology group","Squamous cell carcinoma",180376,0.446,0.439,0.452,"<0.001"
+"Histology group","Epithelial neoplasms, NOS",248446,0.58,0.57,0.591,"<0.001"
+"Histology group","Other",98588,0.396,0.388,0.404,"<0.001"
